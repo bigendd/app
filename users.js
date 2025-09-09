@@ -1,0 +1,60 @@
+const users = [
+  {
+    id: 'user-1',
+    name: 'John Doe',
+    job: 'Développeur',
+    avatar: 'https://randomuser.me/api/portraits/men/1.jpg',
+    email: 'john@example.com',
+    phone: '+33 6 12 34 56 78',
+  },
+  {
+    id: 'user-2',
+    name: 'Dan Doe',
+    job: 'Développeur',
+    avatar: 'https://randomuser.me/api/portraits/men/1.jpg',
+    email: 'john@example.com',
+    phone: '+33 6 12 34 56 78',
+  },
+   {
+    id: 'user-3',
+    name: 'John Doe',
+    job: 'Développeur',
+    avatar: 'https://randomuser.me/api/portraits/men/1.jpg',
+    email: 'john@example.com',
+    phone: '+33 6 12 34 56 78',
+  },
+   {
+    id: 'user-4',
+    name: 'John Doe',
+    job: 'Développeur',
+    avatar: 'https://randomuser.me/api/portraits/men/1.jpg',
+    email: 'john@example.com',
+    phone: '+33 6 12 34 56 78',
+  },
+   {
+    id: 'user-5',
+    name: 'John Doe',
+    job: 'Développeur',
+    avatar: 'https://randomuser.me/api/portraits/men/1.jpg',
+    email: 'john@example.com',
+    phone: '+33 6 12 34 56 78',
+  },
+   {
+    id: 'user-6',
+    name: 'John Doe',
+    job: 'Développeur',
+    avatar: 'https://randomuser.me/api/portraits/men/1.jpg',
+    email: 'john@example.com',
+    phone: '+33 6 12 34 56 78',
+  }, 
+  {
+    id: 'user-7',
+    name: 'John Doe',
+    job: 'Développeur',
+    avatar: 'https://randomuser.me/api/portraits/men/1.jpg',
+    email: 'john@example.com',
+    phone: '+33 6 12 34 56 78',
+  },
+];
+
+export default users;
